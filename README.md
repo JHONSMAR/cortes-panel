@@ -44,6 +44,12 @@ Sem o FFmpeg o painel abre, mas download, corte, prévia e legendas não funcion
 - **Gerenciamento de arquivos**: uso em disco, reaproveitamento de VODs já baixados, limpeza de sobras e exclusão segura de artefatos.
 - **Painel local**: roda em `http://127.0.0.1:8765`, sem depender de serviços externos além do download opcional via YouTube.
 
+## Capturas
+
+![Painel completo: fonte, trechos e exportação](docs/painel-full.png)
+
+![Opções de exportação](docs/secao-exportar.png)
+
 ## Como funciona (pipeline)
 
 1. **Fonte**: informe um link do YouTube ou um caminho de arquivo local.
